@@ -5,6 +5,10 @@ por meio da API de Localidades do IBGE, desenvolvida como
 atividade da disciplina de Desenvolvimento Front-End do curso
 de Ciência da Computação do IFMG — Campus Ibirité.
 
+## Acesso ao projeto
+
+[Aplicação online](https://ibge-react.vercel.app/)
+
 ## Funcionalidades
 
 - Consulta à API de Localidades do IBGE.
